@@ -1,0 +1,9 @@
+# TFCB Homework 01
+## 10/8/25
+### Charlie Thel
+
+- List Object 1
+- List Object 2
+- List Object 3
+
+/mcthel/tfcb-homework01/
