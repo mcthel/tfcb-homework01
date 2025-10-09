@@ -13,7 +13,7 @@ Assignment for [MCB 536](https://github.com/FredHutch/tfcb_2025)
 
 ![Acanthomyrmex_ferox](messy-project-directory/images/casent0901788_Acanthomyrmex_ferox.jpg)
 
-![Cataglyphis_fortis](essy-project-directory/images/casent0906296_Cataglyphis_fortis.jpg)
+![Cataglyphis_fortis](messy-project-directory/images/casent0906296_Cataglyphis_fortis.jpg)
 
 
 
