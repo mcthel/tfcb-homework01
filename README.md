@@ -6,4 +6,4 @@
 - List Object 2
 - List Object 3
 
-/tfcb-homework01/messy-project-directory/images/casent0172345_Rhytidoponera_metallica.jpg
+/../messy-project-directory/images/casent0172345_Rhytidoponera_metallica.jpg
