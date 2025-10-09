@@ -6,4 +6,4 @@
 - List Object 2
 - List Object 3
 
-![crab](messy_project_data/images/casent0172345_Rhytidoponera_metallica.jpg)
+![crab](messy-project-directory/images/casent0172345_Rhytidoponera_metallica.jpg)
