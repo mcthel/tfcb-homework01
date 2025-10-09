@@ -1,10 +1,11 @@
 # TFCB Homework 01
 ## 10/8/25
 Assignment for [MCB 536](https://github.com/FredHutch/tfcb_2025)
-### Lists
-- List Object 1
-- List Object 2
-- List Object 3
+### List of provided animals
+- Rhytidoponera metallic
+- Camponotus darwinii
+- Acanthomyrmex ferox
+- Cataglyphis fortis
 
 ### Embedded images in a table format
 | Animal | Image|
